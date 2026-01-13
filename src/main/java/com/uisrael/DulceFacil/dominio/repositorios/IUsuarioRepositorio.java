@@ -1,0 +1,18 @@
+package com.uisrael.DulceFacil.dominio.repositorios;
+
+import java.util.List;
+import java.util.Optional;
+
+import com.uisrael.DulceFacil.dominio.entidades.Usuario;
+
+public interface IUsuarioRepositorio {
+	Usuario guardar (Usuario usuario);
+	 
+	 Optional<Usuario> buscarPorId(int id);
+	 
+	 List<Usuario> listarTodos();
+	 
+	 void eliminar (int id);
+	
+
+}
